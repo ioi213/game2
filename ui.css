@@ -1,0 +1,43 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+#info {
+    top: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#score,
+#frame {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+#throw-button {
+    background: linear-gradient(45deg, #ff6b6b, #f06595);
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.8);
+    transition: all 0.3s ease;
+}
+
+#throw-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 107, 107, 1);
+}
+
+#throw-button:disabled {
+    background: #555;
+    box-shadow: none;
+    cursor: not-allowed;
+}

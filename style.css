@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+#accuracy-meter {
+    position: absolute;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 25px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 2px solid #fff;
+    border-radius: 15px;
+    z-index: 1;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#accuracy-bar {
+    position: absolute;
+    width: 8px;
+    height: 100%;
+    background: linear-gradient(45deg, #ff6b6b, #f06595);
+    border-radius: 5px;
+}
+
+#good-spot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px; /* The 'good enough' target area */
+    height: 100%;
+    background-color: rgba(255, 165, 0, 0.4);
+    border-radius: 10px;
+}
+
+#sweet-spot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px; /* The target area */
+    height: 100%;
+    background-color: rgba(0, 255, 0, 0.6);
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
